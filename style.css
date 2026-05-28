@@ -1,0 +1,881 @@
+.first-section-row{
+    min-height: 481px;
+}
+.first-section-col{
+    font-family: 'Instrument Serif', Georgia, serif;
+    /* font-size: 45pt; */
+    font-style: italic;
+    letter-spacing: 3px;
+    color: white;
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 0px;
+}
+
+.first-section-col h1{
+    font-size: 48pt;
+}
+
+.first-section-col h3 .bold-text{
+    font-size: 50pt !important;
+}
+
+.first-section-col h4{
+    font-size: 60pt !important;
+}
+
+.projects a button{
+    padding: 15px 25px 15px 25px;
+    border-radius: 25px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.about-row h3, .skills-row h3, .service-row h3, .projects-row h3, .testimonials-row h3, .contact-row h3, .footer-row h3{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 2px;
+    font-size: 40px;
+}
+
+.projects-row h4, .projects-row h5, .contact-row h1{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.about-row h4{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: bold;
+    /* font-style: italic; */
+    letter-spacing: 2px;
+    /* font-size: 40px; */
+}
+
+/* .natasha{
+    border-radius: 2px solid purple;
+} */
+
+.skill-card {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    /* transition: transform 0.3s ease; */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    /* cursor: pointer; */
+    /* height: 280px; */
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+}
+
+.skill-icon img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.service-row .s-row .service-card{
+    height: 200px !important;
+}
+
+.service-card {
+    height: 300px;
+    /* border: none; */
+    border-radius: 25px !important;
+    cursor: pointer;
+}
+
+.service-card .btn {
+    position: relative;
+    z-index: 2;
+}
+
+.service-card .card-body {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    border-radius: 20px;
+    padding: 0;
+}
+
+.service-card:hover .card-body {
+    transform: rotateY(180deg);
+}
+
+/* Front Side */
+.card-title {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #969aac, #e1dede);
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+    transform: rotateY(0deg);
+}
+
+/* Back Side */
+.service-card .btn {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    background: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotateY(180deg);
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid black;
+    transition: all 0.3s;
+}
+
+.service-card .btn:hover {
+    background: white;
+    color: black;
+    transform: rotateY(180deg) scale(1.02);
+}
+
+
+.test1{
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.footer-row{
+    padding: 50px;
+    background-color: black !important;
+    justify-content: flex-start !important;
+}
+
+.footer-row > div{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+
+/* ============================================================
+   BASE STYLES — UNCHANGED
+   ============================================================ */
+
+.first-section-row{
+    min-height: 481px;
+}
+.first-section-col{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-style: italic;
+    letter-spacing: 3px;
+    color: white;
+    background-color: black;
+    padding-top: 50px;
+    padding-bottom: 0px;
+}
+
+.first-section-col h1{
+    font-size: 48pt;
+}
+
+.first-section-col h3 .bold-text{
+    font-size: 50pt !important;
+}
+
+.first-section-col h4{
+    font-size: 60pt !important;
+}
+
+.projects a button{
+    padding: 15px 25px 15px 25px;
+    border-radius: 25px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.about-row h3, .skills-row h3, .service-row h3, .projects-row h3, .testimonials-row h3, .contact-row h3, .footer-row h3{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 2px;
+    font-size: 40px;
+}
+
+.projects-row h4, .projects-row h5, .contact-row h1{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.about-row h4{
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.skill-card {
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+}
+
+.skill-icon img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.service-row .s-row .service-card{
+    height: 200px !important;
+}
+
+.service-card {
+    height: 300px;
+    border-radius: 25px !important;
+    cursor: pointer;
+}
+
+.service-card .btn {
+    position: relative;
+    z-index: 2;
+}
+
+.service-card .card-body {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    border-radius: 20px;
+    padding: 0;
+}
+
+.service-card:hover .card-body {
+    transform: rotateY(180deg);
+}
+
+/* Front Side */
+.card-title {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #969aac, #e1dede);
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+    transform: rotateY(0deg);
+}
+
+/* Back Side */
+.service-card .btn {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    background: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotateY(180deg);
+    font-weight: bold;
+    text-decoration: none;
+    border: 2px solid black;
+    transition: all 0.3s;
+}
+
+.service-card .btn:hover {
+    background: white;
+    color: black;
+    transform: rotateY(180deg) scale(1.02);
+}
+
+.test1{
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+}
+
+.footer-row{
+    padding: 50px;
+    background-color: black !important;
+    justify-content: flex-start !important;
+}
+
+.footer-row > div{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+/* ============================================================
+   GLOBAL RESPONSIVE RESETS
+   ============================================================ */
+
+html, body {
+    overflow-x: hidden !important;
+    width: 100%;
+    position: relative;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================================================
+   NAVBAR — MOBILE FIX
+   ============================================================ */
+
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background-color: black;
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item {
+        margin: 5px 0;
+    }
+
+    .d-flex .btn-outline-light {
+        margin-top: 10px;
+        width: 100%;
+    }
+}
+
+/* ============================================================
+   LARGE DESKTOPS — ≤1200px
+   ============================================================ */
+
+@media (max-width: 1200px) {
+    .first-section-col h1 {
+        font-size: 42pt;
+    }
+
+    .first-section-col h3 .bold-text {
+        font-size: 44pt !important;
+    }
+
+    .first-section-col h4 {
+        font-size: 50pt !important;
+    }
+}
+
+/* ============================================================
+   TABLETS / SMALL DESKTOPS — ≤992px
+   ============================================================ */
+
+@media (max-width: 992px) {
+    .first-section-col h1 {
+        font-size: 36pt;
+    }
+
+    .first-section-col h3 .bold-text {
+        font-size: 38pt !important;
+    }
+
+    .first-section-col h4 {
+        font-size: 42pt !important;
+    }
+
+    .first-section-row {
+        min-height: 400px;
+    }
+
+    .service-card {
+        height: 280px;
+    }
+
+    .service-row .s-row .service-card {
+        height: 280px !important;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+
+    /* Skills: 2 columns on tablet */
+    .skills-row .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    /* Service cards: 2 per row */
+    .service-row .s-row .col-sm-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-bottom: 20px;
+    }
+
+    /* About image — don't let it overflow */
+    .about-row .col-md-6 img {
+        max-width: 320px;
+    }
+}
+
+/* ============================================================
+   TABLETS — ≤768px
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* Hero */
+    .first-section-col {
+        padding-top: 80px;
+        padding-bottom: 80px;
+        text-align: center;
+    }
+
+    .first-section-col h1 {
+        font-size: 28pt;
+    }
+
+    .first-section-col h3 .bold-text {
+        font-size: 30pt !important;
+    }
+
+    .first-section-col h4 {
+        font-size: 32pt !important;
+    }
+
+    .projects a button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    /* Section headings */
+    .about-row h3, .skills-row h3, .service-row h3,
+    .projects-row h3, .testimonials-row h3, .contact-row h3,
+    .footer-row h3 {
+        font-size: 32px;
+    }
+
+    .about-row h4 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    /* About: stack columns, image below text */
+    .about-row .col-md-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .about-row .col-md-6 img {
+        max-width: 260px;
+    }
+
+    .about-row {
+        text-align: left;
+    }
+
+    /* Skills: 2 cols */
+    .skills-row .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .service-row .s-row .service-card {
+        height: 220px !important;
+        width: 100% !important;
+    }
+
+    .card-title {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .service-card .btn {
+        font-size: 14px;
+    }
+
+    .projects-row {
+        padding: 0 20px;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+
+    /* Projects: stack image + text */
+    .projects-row .col-md-6 {
+        padding: 0px 10px;
+        /* text-align: center !important; */
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-top: 20px !important;
+    }
+
+    .projects-row img {
+        width: 100%;
+    }
+
+    .projects-row .mt-3 {
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Reverse order for projects where image comes first on desktop */
+    .projects-row.mt-3 .col-md-6:first-child,
+    .projects-row.mt-5 .col-md-6:first-child {
+        order: 0;
+    }
+
+    .projects-row h4 {
+        font-size: 22px;
+        margin-top: 10px;
+    }
+
+    .projects-row h5 {
+        font-size: 17px;
+    }
+
+    /* Testimonials */
+    .testimonials-row {
+        margin-top: 60px !important;
+    }
+
+    .testimonials-row .fst-italic {
+        font-size: 14px;
+    }
+
+    .testimonials-row h4 {
+        font-size: 18px;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 30px;
+        height: 30px;
+        background-size: 50%;
+    }
+
+    /* Contact: stack columns */
+    .contact-row .col-md-6 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        margin-top: 20px !important;
+    }
+
+    .contact-row h1 {
+        font-size: 28px;
+    }
+
+    /* Footer columns stack */
+    .footer-row {
+        padding: 40px 20px;
+        flex-wrap: wrap;
+    }
+
+    .footer-row .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-bottom: 30px;
+    }
+}
+
+/* ============================================================
+   MOBILE — ≤576px
+   ============================================================ */
+
+@media (max-width: 576px) {
+    .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .g-4 {
+        --bs-gutter-x: 1rem;
+    }
+
+    /* Hero */
+    .first-section-row {
+        min-height: 350px;
+    }
+
+    .first-section-col h1 {
+        font-size: 22pt;
+    }
+
+    .first-section-col h3 .bold-text {
+        font-size: 24pt !important;
+    }
+
+    .first-section-col h4 {
+        font-size: 26pt !important;
+    }
+
+    /* Section headings */
+    .about-row h3, .skills-row h3, .service-row h3,
+    .projects-row h3, .testimonials-row h3, .contact-row h3,
+    .footer-row h3 {
+        font-size: 28px;
+    }
+
+    .about-row h4 {
+        font-size: 16px;
+        padding: 10px !important;
+    }
+
+    /* About */
+    .about-row p {
+        font-size: 14px;
+    }
+
+    .about-row ul {
+        padding-left: 20px;
+        font-size: 14px;
+    }
+
+    .about-row ul li {
+        margin-bottom: 8px;
+    }
+
+    .about-row .col-md-6 img {
+        max-width: 200px;
+    }
+
+    /* Skills: 2 cols on mobile */
+    .skills-row .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+        margin-bottom: 0;
+    }
+
+    .skill-card {
+        padding: 15px;
+    }
+
+    .skill-icon img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .skill-card h4 {
+        font-size: 15px;
+    }
+
+    /* Services: 1 per row on small mobile */
+    .service-row .s-row .service-card {
+        height: 180px !important;
+    }
+
+    .card-title {
+        font-size: 0.95rem;
+        padding: 12px;
+    }
+
+    .service-card .btn {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    /* Projects */
+    .projects-row {
+        margin-top: 40px !important;
+    }
+
+    .projects-row h4 {
+        font-size: 20px;
+    }
+
+    .projects-row h5 {
+        font-size: 15px;
+    }
+
+    .projects-row p {
+        font-size: 13px;
+    }
+
+    /* Testimonials */
+    .testimonials-row {
+        margin-top: 60px !important;
+    }
+
+    .testimonials-row .col-md-8 {
+        padding: 0 15px;
+    }
+
+    .testimonials-row .fst-italic {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .testimonials-row h4 {
+        font-size: 16px;
+    }
+
+    .test1 {
+        width: 70px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        opacity: 0.6;
+    }
+
+    /* Contact */
+    .contact-row {
+        margin-top: 60px !important;
+    }
+
+    .contact-row h1 {
+        font-size: 24px;
+        /* text-align: center; */
+    }
+
+    .contact-row p {
+        font-size: 14px;
+        /* text-align: center; */
+    }
+
+    .contact-row form {
+        padding: 0 5px;
+    }
+
+    .contact-row .form-control,
+    .contact-row .form-select {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    /* Footer: 1 col on mobile */
+    .footer-row {
+        padding: 30px 15px;
+    }
+
+    .footer-row .col-md-3 {
+        flex: 0 0 100%;
+        max-width: 100%;
+        text-align: center;
+        margin-bottom: 25px;
+    }
+
+    .footer-row ul {
+        text-align: center;
+    }
+
+    .footer-row h3 {
+        font-size: 22px !important;
+        margin-bottom: 15px !important;
+    }
+
+    .footer-row p {
+        font-size: 13px;
+    }
+
+    .footer-row ul li {
+        margin-bottom: 8px !important;
+    }
+
+    .footer-row ul li a {
+        font-size: 13px;
+    }
+
+    .footer-row .fab,
+    .footer-row .fas {
+        font-size: 18px;
+    }
+
+    .footer-row .border-top {
+        margin-top: 20px !important;
+        padding-top: 15px !important;
+    }
+
+    .footer-row .small {
+        font-size: 11px;
+    }
+}
+
+/* ============================================================
+   EXTRA SMALL — ≤400px
+   ============================================================ */
+
+@media (max-width: 400px) {
+    .first-section-col h1 {
+        font-size: 18pt;
+    }
+
+    .first-section-col h3 .bold-text {
+        font-size: 20pt !important;
+    }
+
+    .first-section-col h4 {
+        font-size: 22pt !important;
+    }
+
+    .about-row h3, .skills-row h3, .service-row h3,
+    .projects-row h3, .testimonials-row h3, .contact-row h3 {
+        font-size: 24px;
+    }
+
+    .projects a button {
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+
+    .service-card .btn {
+        font-size: 11px;
+    }
+
+    .contact-row h1 {
+        font-size: 20px;
+    }
+
+    .contact-row .form-text small {
+        font-size: 10px;
+    }
+
+    /* Skills: still 2 cols even on tiny screens */
+    .skills-row .col-md-3 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .skill-icon img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .skill-card h4 {
+        font-size: 13px;
+    }
+}
