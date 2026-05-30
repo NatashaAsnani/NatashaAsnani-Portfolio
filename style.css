@@ -215,7 +215,7 @@
     font-size: 40px;
 }
 
-.projects-row h4, .projects-row h5, .contact-row h1{
+.projects-row h4, .projects-row h5, .contact-row h1, .testimonials-row h4{
     font-family: 'Instrument Serif', Georgia, serif;
     font-weight: bold;
     font-style: italic;
@@ -284,12 +284,20 @@
     background: linear-gradient(135deg, #969aac, #e1dede);
     color: black;
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     padding: 20px;
     font-weight: bold;
     text-align: center;
     transform: rotateY(0deg);
+}
+
+.card-title img {
+    width: 130px;
+    height: 130px;
+    /* margin-bottom: 30px; */
+    object-fit: contain;
 }
 
 /* Back Side */
@@ -323,6 +331,10 @@
     border-radius: 50%;
 }
 
+form input:focus, form textarea:focus, form select:focus{
+    box-shadow: none !important;
+    outline: none !important;
+}
 .footer-row{
     padding: 50px;
     background-color: black !important;
